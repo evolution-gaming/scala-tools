@@ -19,8 +19,8 @@ crossScalaVersions := Seq("2.13.18", "3.3.8")
 Compile / doc / scalacOptions ++= Seq("-groups", "-implicits", "-no-link-warnings")
 
 libraryDependencies ++= Seq(
-  "com.typesafe.scala-logging" %% "scala-logging" % "3.9.5",
-  "com.evolutiongaming" %% "executor-tools" % "1.0.4",
+  "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0",
+  "com.evolutiongaming" %% "executor-tools" % "1.0.5",
   "org.scalatest" %% "scalatest" % "3.2.20" % Test,
 )
 
